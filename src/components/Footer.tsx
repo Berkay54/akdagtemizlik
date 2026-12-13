@@ -50,7 +50,7 @@ export function Footer() {
           </ul>
         </div>
         <nav className="footer-column" aria-label="Alt menü"><p className="footer-heading">Keşfedin</p><ul>{navigation.map(item => <li key={item.href}><a href={item.href}>{item.label}</a></li>)}</ul></nav>
-        <div className="footer-column"><p className="footer-heading">Hizmet Bölgelerimiz</p><ul className="footer-regions">{['Karşıyaka', 'Çiğli', 'Bostanlı', 'Mavişehir'].map(region => <li key={region}>{region}</li>)}</ul><a className="footer-area-link" href="#bolgeler">Bölgeleri inceleyin<ArrowUpRight size={14} aria-hidden="true" /></a></div>
+        <div className="footer-column"><p className="footer-heading">Hizmet Bölgelerimiz</p><ul className="footer-regions">{['Karşıyaka', 'Çiğli', 'Şemikler', 'Atakent'].map(region => <li key={region}>{region}</li>)}</ul><a className="footer-area-link" href="#bolgeler">Bölgeleri inceleyin<ArrowUpRight size={14} aria-hidden="true" /></a></div>
         <div className="footer-column footer-contact"><p className="footer-heading">Birlikte Başlayalım</p><p>İhtiyacınıza uygun temizlik için bize ulaşın.</p><ContactPeople compact /></div>
       </div>
       <div className="footer-bottom">

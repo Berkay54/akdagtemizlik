@@ -11,8 +11,8 @@ gsap.registerPlugin(ScrollTrigger)
 const regions = [
   { name: 'Karşıyaka', description: 'Apartman merdivenleri, bina girişleri ve ortak alanlar için düzenli temizlik.' },
   { name: 'Çiğli', description: 'Apartman, ofis ve yaşam alanlarınızın ihtiyaçlarına uygun profesyonel hizmet.' },
-  { name: 'Bostanlı', description: 'Evlerden iş yerlerine, her alan için özenli ve detaylı temizlik.' },
-  { name: 'Mavişehir', description: 'Apartman ve site ortak alanlarından evlere, planlı ve titiz temizlik.' },
+  { name: 'Şemikler', description: 'Evlerden iş yerlerine, her alan için özenli ve detaylı temizlik.' },
+  { name: 'Atakent', description: 'Apartman ve site ortak alanlarından evlere, planlı ve titiz temizlik.' },
 ]
 
 const RIPPLES = [0, 1, 2, 3]
@@ -51,7 +51,7 @@ export function Regions() {
             <span className="section-eyebrow"><span aria-hidden="true" />İzmir hizmet bölgelerimiz</span>
             İzmir'de,<br /><span>size yakınız.</span>
           </h2>
-          <p className="regions-copy">Karşıyaka, Çiğli, Bostanlı ve Mavişehir başta olmak üzere yakın çevrede yaşam ve çalışma alanlarınıza özenle ulaşıyoruz.</p>
+          <p className="regions-copy">Karşıyaka, Çiğli, Şemikler ve Atakent başta olmak üzere yakın çevrede yaşam ve çalışma alanlarınıza özenle ulaşıyoruz.</p>
         </div>
         <ul className="region-list" aria-label="Hizmet verdiğimiz bölgeler">
           {regions.map((region, index) => {

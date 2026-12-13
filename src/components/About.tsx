@@ -87,7 +87,7 @@ export function About() {
           <span className="headline-line accent"><span>İçiniz rahat bir gün.</span></span>
         </h2>
         <p className="about-lead">{LEAD.split(' ').map((word, index) => <span className="word" key={index}>{word} </span>)}</p>
-        <p className="about-description">Akdağ Temizlik olarak İzmir'de, başta Karşıyaka ve Çiğli olmak üzere Bostanlı, Mavişehir ve çevresinde profesyonel temizlik hizmeti sunuyoruz. Apartman merdivenleri ve ortak alanlardan ofislere, inşaat sonrası alanlardan ev ve villalara kadar her mekâna aynı titizlikle yaklaşıyoruz.</p>
+        <p className="about-description">Akdağ Temizlik olarak İzmir'de, başta Karşıyaka ve Çiğli olmak üzere Şemikler, Atakent ve çevresinde profesyonel temizlik hizmeti sunuyoruz. Apartman merdivenleri ve ortak alanlardan ofislere, ev ve villalara kadar her mekâna aynı titizlikle yaklaşıyoruz.</p>
         <p className="about-description">Amacımız; düzenli, özenli ve ihtiyaçlarınıza uygun bir hizmetle yaşamınıza kolaylık katmak. Bina girişinden son basamağa, çalışma masanızdan evinizin köşelerine kadar temizliği bir bütün olarak ele alıyoruz.</p>
         <ul className="about-principles" aria-label="Hizmet yaklaşımımız">
           {principles.map(({ icon: Icon, title, description }) => <li key={title}><span className="about-principle-icon"><Icon size={20} aria-hidden="true" /></span><div><h3>{title}</h3><p>{description}</p></div></li>)}

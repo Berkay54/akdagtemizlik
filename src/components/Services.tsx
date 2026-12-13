@@ -42,7 +42,7 @@ export function Services() {
         const Icon = service.icon
         return <article className="service-card reveal" key={service.id} aria-labelledby={`service-${service.id}`} style={{ '--reveal-delay': `${index * 90}ms` } as CSSProperties}>
           <div className={`service-media service-media-${service.id}`}>
-            {service.image ? <img src={service.image} srcSet={service.imageSrcSet} sizes="(max-width: 639px) 90vw, (max-width: 1100px) 44vw, (max-width: 1800px) 21vw, 380px" alt={service.imageAlt} loading="lazy" decoding="async" width={service.imageWidth} height={service.imageHeight} /> : <div className="service-image-placeholder" role="img" aria-label={`${service.imageAlt} görseli için ayrılmış alan`}><Icon size={42} aria-hidden="true" /><span>Görsel yakında</span></div>}
+            {service.image ? <img src={service.image} srcSet={service.imageSrcSet} sizes="(max-width: 639px) 90vw, (max-width: 1100px) 44vw, (max-width: 1800px) 29vw, 540px" alt={service.imageAlt} loading="lazy" decoding="async" width={service.imageWidth} height={service.imageHeight} /> : <div className="service-image-placeholder" role="img" aria-label={`${service.imageAlt} görseli için ayrılmış alan`}><Icon size={42} aria-hidden="true" /><span>Görsel yakında</span></div>}
             <span className="service-index" aria-hidden="true">0{index + 1}</span>
           </div>
           <div className="service-body">

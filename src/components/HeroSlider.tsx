@@ -158,10 +158,10 @@ export function HeroSlider() {
         </div>
       </div>
     </div>
-    <div className="hero-badge" role="img" aria-label="Hizmet bölgeleri: Karşıyaka, Bostanlı, Mavişehir, Çiğli">
+    <div className="hero-badge" role="img" aria-label="Hizmet bölgeleri: Karşıyaka, Çiğli, Şemikler, Atakent">
       <svg className="hero-badge-ring" viewBox="0 0 128 128" aria-hidden="true">
         <defs><path id="hero-badge-path" d="M64,64 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" /></defs>
-        <text><textPath href="#hero-badge-path" textLength="286" lengthAdjust="spacing">KARŞIYAKA · BOSTANLI · MAVİŞEHİR · ÇİĞLİ ·</textPath></text>
+        <text><textPath href="#hero-badge-path" textLength="286" lengthAdjust="spacing">KARŞIYAKA · ÇİĞLİ · ŞEMİKLER · ATAKENT ·</textPath></text>
       </svg>
       <MapPin className="hero-badge-pin" size={24} aria-hidden="true" />
     </div>

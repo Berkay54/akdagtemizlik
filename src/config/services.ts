@@ -1,7 +1,6 @@
 ﻿import { optimizedImages } from './images'
-import { Building2, BriefcaseBusiness, HardHat, House } from 'lucide-react'
+import { Building2, BriefcaseBusiness, House } from 'lucide-react'
 const stairsImage = optimizedImages['merdiven-temizligi']
-const constructionImage = optimizedImages['insaat-sonrasi-temizlik']
 const villaImage = optimizedImages['ev-villa-temizligi']
 const officeImage = optimizedImages['ofis-temizligi']
 
@@ -21,14 +20,6 @@ export const services = [
     image: officeImage.src, imageSrcSet: officeImage.srcSet, imageWidth: officeImage.width, imageHeight: officeImage.height,
     imageAlt: 'Modern ofiste cam bölmeleri ve zemini temizleyen profesyonel ekip',
     icon: BriefcaseBusiness,
-  },
-  {
-    id: 'insaat-sonrasi',
-    title: 'İnşaat Sonrası Temizlik',
-    description: 'Tadilat ve inşaat sonrası biriken toz, kir ve kalıntılara yönelik detaylı temizlik. Yeni alanınızı kullanıma hazırlayan özenli çalışma.',
-    image: constructionImage.src, imageSrcSet: constructionImage.srcSet, imageWidth: constructionImage.width, imageHeight: constructionImage.height,
-    imageAlt: 'İnşaat sonrası zemindeki toz ve kalıntıları süpüren, camları temizleyen ekip',
-    icon: HardHat,
   },
   {
     id: 'ev-villa',

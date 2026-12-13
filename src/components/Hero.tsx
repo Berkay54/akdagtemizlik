@@ -15,7 +15,7 @@ export function Hero() {
           <span className="headline-line"><span>her adımında,</span></span>
           <span className="headline-line accent"><span>özenli temizlik.</span></span>
         </h1>
-        <p className="hero-copy">Merdivenlerden bina girişine, ortak yaşam alanlarınızda titiz temizlik. Karşıyaka, Çiğli ve çevresinde profesyonel ekibimizle düzenli hizmet sunuyoruz.</p>
+        <p className="hero-copy">Apartmanınızın merdivenlerini, girişini ve ortak alanlarını temizliyoruz. Karşıyaka, Çiğli ve çevresinde profesyonel ekibimizle düzenli hizmet sunuyoruz.</p>
         <div className="hero-actions"><QuoteLink /><a className="text-link" href="#hizmetler">Hizmetleri İncele<ArrowRight size={18} aria-hidden="true" /></a></div>
         <ul className="hero-trust" aria-label="Hizmet yaklaşımımız">
           {TRUST_ITEMS.map((label, index) => <li key={label}><span aria-hidden="true">0{index + 1}</span>{label}</li>)}

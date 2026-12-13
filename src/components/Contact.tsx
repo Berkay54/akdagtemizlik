@@ -10,7 +10,7 @@ import './Contact.css'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const REGIONS = ['Karşıyaka', 'Çiğli', 'Bostanlı', 'Mavişehir', 'Diğer / Yakın çevre']
+const REGIONS = ['Karşıyaka', 'Çiğli', 'Şemikler', 'Atakent', 'Diğer / Yakın çevre']
 
 export function Contact() {
   const root = useRef<HTMLElement>(null)
@@ -73,7 +73,7 @@ export function Contact() {
         </h2>
         <p className="contact-description">İhtiyacınızı anlatın, alanınıza uygun temizlik hizmetini birlikte değerlendirelim. Fiyat teklifi için WhatsApp üzerinden bize ulaşabilirsiniz.</p>
         <ContactPeople />
-        <div className="contact-area"><MapPin size={18} aria-hidden="true" /><div><p className="contact-area-title">Hizmet bölgelerimiz</p><p>Karşıyaka · Çiğli · Bostanlı · Mavişehir ve yakın çevresi, İzmir</p></div></div>
+        <div className="contact-area"><MapPin size={18} aria-hidden="true" /><div><p className="contact-area-title">Hizmet bölgelerimiz</p><p>Karşıyaka · Çiğli · Şemikler · Atakent ve yakın çevresi, İzmir</p></div></div>
       </div>
 
       <form className="contact-form" action={`https://wa.me/${WHATSAPP_NUMBER}`} method="get" target="_blank" rel="noopener noreferrer" onSubmit={submit} aria-labelledby="contact-form-title">
